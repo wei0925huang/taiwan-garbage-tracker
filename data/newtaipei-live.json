@@ -2,21 +2,21 @@
   "meta": {
     "sourceUrl": "https://data.ntpc.gov.tw/api/datasets/28ab4122-60e1-4065-98e5-abccb69aaca6/csv/file",
     "dataType": "LIVE_GPS",
-    "fetchedAt": "2026-11-28T23:45:26.977321+00:00",
+    "fetchedAt": "2026-11-29T03:58:42.486018+00:00",
     "count": 1,
     "error": ""
   },
   "records": [
     {
       "dataType": "LIVE_GPS",
-      "lineid": "235035",
+      "lineid": "239008",
       "lineName": "",
-      "car": "647-TV",
-      "time": "2026/11/28 23:55:43",
-      "location": "新北市新店區薏仁坑路6-3號",
-      "longitude": 121.499621666667,
-      "latitude": 24.9588416666667,
-      "cityname": "中和區",
+      "car": "891-R6",
+      "time": "2026/11/29 10:38:25",
+      "location": "新北市鶯歌區尖山路101巷18-5號",
+      "longitude": 121.34763,
+      "latitude": 24.9424883333333,
+      "cityname": "鶯歌區",
       "speed": null,
       "arrival": ""
     }
