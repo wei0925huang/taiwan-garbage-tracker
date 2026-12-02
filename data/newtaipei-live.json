@@ -2,21 +2,21 @@
   "meta": {
     "sourceUrl": "https://data.ntpc.gov.tw/api/datasets/28ab4122-60e1-4065-98e5-abccb69aaca6/csv/file",
     "dataType": "LIVE_GPS",
-    "fetchedAt": "2026-12-01T20:21:39.813217+00:00",
+    "fetchedAt": "2026-12-02T16:18:52.052011+00:00",
     "count": 1,
     "error": ""
   },
   "records": [
     {
       "dataType": "LIVE_GPS",
-      "lineid": "251003",
+      "lineid": "235062",
       "lineName": "",
-      "car": "KEU-3217",
-      "time": "2026/12/01 22:56:55",
-      "location": "新北市淡水區中正路二段18號",
-      "longitude": 121.419693333333,
-      "latitude": 25.1811533333333,
-      "cityname": "淡水區",
+      "car": "005-UY",
+      "time": "2026/12/02 19:55:05",
+      "location": "新北市中和區員山路36巷16-3號",
+      "longitude": 121.484576666667,
+      "latitude": 24.9912816666667,
+      "cityname": "中和區",
       "speed": null,
       "arrival": ""
     }
