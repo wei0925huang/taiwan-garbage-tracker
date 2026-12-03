@@ -2,8 +2,8 @@
   "meta": {
     "sourceUrl": "https://data.taipei/api/dataset/6bb3304b-4f46-4bb0-8cd1-60c66dcd1cae/resource/a6e90031-7ec4-4089-afb5-361a4efe7202/download",
     "dataType": "SCHEDULE",
-    "fetchedAt": "2026-12-02T16:18:54.828233+00:00",
-    "count": 4011,
+    "fetchedAt": "2026-12-03T18:18:43.882777+00:00",
+    "count": 4012,
     "error": ""
   },
   "records": [
@@ -62051,6 +62051,23 @@
       "location": "臺北市南港區研究院路2段178號前",
       "longitude": 121.61697,
       "latitude": 25.03766,
+      "cityname": "南港區",
+      "speed": null,
+      "village": "九如里",
+      "team": "舊莊分隊",
+      "trip": "第2車"
+    },
+    {
+      "dataType": "SCHEDULE",
+      "lineid": "舊莊-2",
+      "lineName": "舊莊-2",
+      "car": "KEJ-0573",
+      "time": "1951",
+      "arrival": "1951",
+      "departure": "2000",
+      "location": "臺北市南港區研究院路3段2巷16號對面",
+      "longitude": 121.6160628,
+      "latitude": 25.036617734018307,
       "cityname": "南港區",
       "speed": null,
       "village": "九如里",
