@@ -2,21 +2,21 @@
   "meta": {
     "sourceUrl": "https://data.ntpc.gov.tw/api/datasets/28ab4122-60e1-4065-98e5-abccb69aaca6/csv/file",
     "dataType": "LIVE_GPS",
-    "fetchedAt": "2026-12-06T06:57:54.076000+00:00",
+    "fetchedAt": "2026-12-06T16:12:55.826034+00:00",
     "count": 1,
     "error": ""
   },
   "records": [
     {
       "dataType": "LIVE_GPS",
-      "lineid": "221032",
+      "lineid": "235007",
       "lineName": "",
-      "car": "130-UY",
-      "time": "2026/12/06 14:31:55",
-      "location": "新北市汐止區長江街100巷1號",
-      "longitude": 121.655948333333,
-      "latitude": 25.06975,
-      "cityname": "汐止區",
+      "car": "352-BY",
+      "time": "2026/12/06 23:32:21",
+      "location": "新北市中和區員山路36巷16-2號",
+      "longitude": 121.485285,
+      "latitude": 24.991875,
+      "cityname": "中和區",
       "speed": null,
       "arrival": ""
     }
