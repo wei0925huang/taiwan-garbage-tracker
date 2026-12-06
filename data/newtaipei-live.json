@@ -2,21 +2,21 @@
   "meta": {
     "sourceUrl": "https://data.ntpc.gov.tw/api/datasets/28ab4122-60e1-4065-98e5-abccb69aaca6/csv/file",
     "dataType": "LIVE_GPS",
-    "fetchedAt": "2026-12-05T23:58:54.827349+00:00",
+    "fetchedAt": "2026-12-06T06:57:54.076000+00:00",
     "count": 1,
     "error": ""
   },
   "records": [
     {
       "dataType": "LIVE_GPS",
-      "lineid": "251010",
+      "lineid": "221032",
       "lineName": "",
-      "car": "413-VK",
-      "time": "2026/12/05 23:00:22",
-      "location": "新北市淡水區中正路二段31號",
-      "longitude": 121.419575,
-      "latitude": 25.1814366666667,
-      "cityname": "淡水區",
+      "car": "130-UY",
+      "time": "2026/12/06 14:31:55",
+      "location": "新北市汐止區長江街100巷1號",
+      "longitude": 121.655948333333,
+      "latitude": 25.06975,
+      "cityname": "汐止區",
       "speed": null,
       "arrival": ""
     }
