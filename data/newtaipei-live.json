@@ -2,21 +2,21 @@
   "meta": {
     "sourceUrl": "https://data.ntpc.gov.tw/api/datasets/28ab4122-60e1-4065-98e5-abccb69aaca6/csv/file",
     "dataType": "LIVE_GPS",
-    "fetchedAt": "2026-12-08T03:47:06.558536+00:00",
+    "fetchedAt": "2026-12-08T14:57:05.301245+00:00",
     "count": 1,
     "error": ""
   },
   "records": [
     {
       "dataType": "LIVE_GPS",
-      "lineid": "227004",
+      "lineid": "251003",
       "lineName": "",
-      "car": "KEU-5212",
-      "time": "2026/12/08 11:46:05",
-      "location": "新北市雙溪區魚行里內厝6號",
-      "longitude": 121.891218333333,
-      "latitude": 25.026105,
-      "cityname": "雙溪區",
+      "car": "KEU-3217",
+      "time": "2026/12/08 22:55:56",
+      "location": "新北市淡水區淡海路239號",
+      "longitude": 121.420175,
+      "latitude": 25.1859483333333,
+      "cityname": "淡水區",
       "speed": null,
       "arrival": ""
     }
