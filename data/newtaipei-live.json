@@ -2,21 +2,21 @@
   "meta": {
     "sourceUrl": "https://data.ntpc.gov.tw/api/datasets/28ab4122-60e1-4065-98e5-abccb69aaca6/csv/file",
     "dataType": "LIVE_GPS",
-    "fetchedAt": "2026-12-10T03:54:27.867119+00:00",
+    "fetchedAt": "2026-12-10T19:11:21.525565+00:00",
     "count": 1,
     "error": ""
   },
   "records": [
     {
       "dataType": "LIVE_GPS",
-      "lineid": "228005",
+      "lineid": "251003",
       "lineName": "",
-      "car": "KEL-5003",
-      "time": "2026/12/10 11:49:19",
-      "location": "新北市貢寮區貢寮里朝陽街1-2號",
-      "longitude": 121.912331666667,
-      "latitude": 25.0212516666667,
-      "cityname": "貢寮區",
+      "car": "KEU-3217",
+      "time": "2026/12/10 22:54:59",
+      "location": "新北市淡水區中正路二段18號",
+      "longitude": 121.419683333333,
+      "latitude": 25.1811666666667,
+      "cityname": "淡水區",
       "speed": null,
       "arrival": ""
     }
