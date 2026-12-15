@@ -4,8 +4,8 @@
     "dataType": "DYNAMIC_DATA",
     "fetchedAt": "2026-12-08T03:47:13.392673+00:00",
     "count": 661,
-    "error": "URLError: <urlopen error timed out>",
-    "lastAttemptAt": "2026-12-14T10:17:09.508501+00:00"
+    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "lastAttemptAt": "2026-12-15T07:45:49.455673+00:00"
   },
   "records": [
     {
