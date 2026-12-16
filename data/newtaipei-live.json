@@ -4,7 +4,8 @@
     "dataType": "LIVE_GPS",
     "fetchedAt": "2026-12-16T03:14:17.717277+00:00",
     "count": 1,
-    "error": ""
+    "error": "RemoteDisconnected: Remote end closed connection without response",
+    "lastAttemptAt": "2026-12-16T14:31:26.656989+00:00"
   },
   "records": [
     {
