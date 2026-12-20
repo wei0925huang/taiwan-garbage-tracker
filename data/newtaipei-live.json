@@ -2,21 +2,21 @@
   "meta": {
     "sourceUrl": "https://data.ntpc.gov.tw/api/datasets/28ab4122-60e1-4065-98e5-abccb69aaca6/csv/file",
     "dataType": "LIVE_GPS",
-    "fetchedAt": "2026-12-20T04:50:23.518973+00:00",
+    "fetchedAt": "2026-12-20T10:33:41.286262+00:00",
     "count": 1,
     "error": ""
   },
   "records": [
     {
       "dataType": "LIVE_GPS",
-      "lineid": "241031",
+      "lineid": "220089",
       "lineName": "",
-      "car": "062-VK",
-      "time": "2026/12/20 11:36:23",
-      "location": "新北市三重區重新路四段65號",
-      "longitude": 121.487291666667,
-      "latitude": 25.0570533333333,
-      "cityname": "三重區",
+      "car": "245-BX",
+      "time": "2026/12/20 14:56:18",
+      "location": "新北市板橋區民生路二段120號",
+      "longitude": 121.470383333333,
+      "latitude": 25.0195766666667,
+      "cityname": "板橋區",
       "speed": null,
       "arrival": ""
     }
