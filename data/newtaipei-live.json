@@ -2,21 +2,21 @@
   "meta": {
     "sourceUrl": "https://data.ntpc.gov.tw/api/datasets/28ab4122-60e1-4065-98e5-abccb69aaca6/csv/file",
     "dataType": "LIVE_GPS",
-    "fetchedAt": "2026-12-20T10:33:41.286262+00:00",
+    "fetchedAt": "2026-12-20T15:48:24.523195+00:00",
     "count": 1,
     "error": ""
   },
   "records": [
     {
       "dataType": "LIVE_GPS",
-      "lineid": "220089",
+      "lineid": "224010",
       "lineName": "",
-      "car": "245-BX",
-      "time": "2026/12/20 14:56:18",
-      "location": "新北市板橋區民生路二段120號",
-      "longitude": 121.470383333333,
-      "latitude": 25.0195766666667,
-      "cityname": "板橋區",
+      "car": "BWM-8121",
+      "time": "2026/12/20 20:42:20",
+      "location": "新北市瑞芳區民權街3-1號",
+      "longitude": 121.809351666667,
+      "latitude": 25.1082216666667,
+      "cityname": "瑞芳區",
       "speed": null,
       "arrival": ""
     }
