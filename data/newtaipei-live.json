@@ -2,20 +2,20 @@
   "meta": {
     "sourceUrl": "https://data.ntpc.gov.tw/api/datasets/28ab4122-60e1-4065-98e5-abccb69aaca6/csv/file",
     "dataType": "LIVE_GPS",
-    "fetchedAt": "2026-12-27T07:50:45.301679+00:00",
+    "fetchedAt": "2026-12-27T15:01:07.092145+00:00",
     "count": 1,
     "error": ""
   },
   "records": [
     {
       "dataType": "LIVE_GPS",
-      "lineid": "220009",
+      "lineid": "220025",
       "lineName": "",
-      "car": "KEX-0356",
-      "time": "2026/12/27 14:47:34",
-      "location": "新北市板橋區民生路二段120號",
-      "longitude": 121.470408333333,
-      "latitude": 25.0196466666667,
+      "car": "610-BX",
+      "time": "2026/12/27 21:55:24",
+      "location": "新北市板橋區華東街1-2號",
+      "longitude": 121.44861,
+      "latitude": 24.9948616666667,
       "cityname": "板橋區",
       "speed": null,
       "arrival": ""
