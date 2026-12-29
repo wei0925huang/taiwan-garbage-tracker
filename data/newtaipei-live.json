@@ -2,21 +2,34 @@
   "meta": {
     "sourceUrl": "https://data.ntpc.gov.tw/api/datasets/28ab4122-60e1-4065-98e5-abccb69aaca6/csv/file",
     "dataType": "LIVE_GPS",
-    "fetchedAt": "2026-12-28T21:12:29.750637+00:00",
-    "count": 1,
+    "fetchedAt": "2026-12-29T03:44:58.338466+00:00",
+    "count": 2,
     "error": ""
   },
   "records": [
     {
       "dataType": "LIVE_GPS",
-      "lineid": "235035",
+      "lineid": "227004",
       "lineName": "",
-      "car": "647-TV",
-      "time": "2026/12/28 23:40:01",
-      "location": "新北市中和區景新街410巷17-2號",
-      "longitude": 121.511873333333,
-      "latitude": 24.9889,
-      "cityname": "中和區",
+      "car": "KEU-5212",
+      "time": "2026/12/29 11:43:28",
+      "location": "新北市雙溪區魚行里內厝6號",
+      "longitude": 121.891268333333,
+      "latitude": 25.02604,
+      "cityname": "雙溪區",
+      "speed": null,
+      "arrival": ""
+    },
+    {
+      "dataType": "LIVE_GPS",
+      "lineid": "220089",
+      "lineName": "",
+      "car": "491-VK",
+      "time": "2026/12/29 11:43:30",
+      "location": "新北市板橋區民生路二段161巷1號",
+      "longitude": 121.470001666667,
+      "latitude": 25.0201133333333,
+      "cityname": "板橋區",
       "speed": null,
       "arrival": ""
     }
