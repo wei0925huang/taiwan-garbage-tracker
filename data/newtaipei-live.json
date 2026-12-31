@@ -2,21 +2,34 @@
   "meta": {
     "sourceUrl": "https://data.ntpc.gov.tw/api/datasets/28ab4122-60e1-4065-98e5-abccb69aaca6/csv/file",
     "dataType": "LIVE_GPS",
-    "fetchedAt": "2026-12-31T16:57:33.366119+00:00",
-    "count": 1,
+    "fetchedAt": "2026-12-31T22:29:43.969586+00:00",
+    "count": 2,
     "error": ""
   },
   "records": [
     {
       "dataType": "LIVE_GPS",
-      "lineid": "251006",
+      "lineid": "232015",
       "lineName": "",
-      "car": "443-VK",
-      "time": "2026/12/31 23:50:43",
-      "location": "新北市淡水區新市二路二段20號",
-      "longitude": 121.425533333333,
-      "latitude": 25.1945066666667,
-      "cityname": "淡水區",
+      "car": "291-BY",
+      "time": "2027/01/01 06:28:04",
+      "location": "新北市坪林區北宜路八段558號",
+      "longitude": 121.71795,
+      "latitude": 24.9093416666667,
+      "cityname": "坪林區",
+      "speed": null,
+      "arrival": ""
+    },
+    {
+      "dataType": "LIVE_GPS",
+      "lineid": "252005",
+      "lineName": "",
+      "car": "KEV-0023",
+      "time": "2027/01/01 06:28:02",
+      "location": "新北市三芝區中正路三段3號",
+      "longitude": 121.503183333333,
+      "latitude": 25.2543933333333,
+      "cityname": "三芝區",
       "speed": null,
       "arrival": ""
     }
