@@ -4,7 +4,8 @@
     "dataType": "LIVE_GPS",
     "fetchedAt": "2027-01-02T00:15:21.636858+00:00",
     "count": 9,
-    "error": ""
+    "error": "ValueError: 來源回傳 0 筆有效座標，保留上一批有效資料",
+    "lastAttemptAt": "2027-01-02T06:39:02.604319+00:00"
   },
   "records": [
     {
